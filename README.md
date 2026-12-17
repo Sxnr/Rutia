@@ -1,39 +1,64 @@
-# Rutia 🇨🇱
+<h1 align="center">Rutia</h1>
 
-[![Pruebas](https://github.com/Sxnr/Rutia/actions/workflows/pruebas.yml/badge.svg)](https://github.com/Sxnr/Rutia/actions/workflows/pruebas.yml) [![APK Android](https://github.com/Sxnr/Rutia/actions/workflows/apk-android.yml/badge.svg)](https://github.com/Sxnr/Rutia/actions/workflows/apk-android.yml)
+<p align="center">
+  <b>Rutas turísticas por Santiago en segundos, armadas según tu tiempo, presupuesto e intereses.</b>
+</p>
 
-> Para el turista de larga distancia al que le cuesta decidir qué visitar en Santiago entre tantas alternativas, Rutia entrega en segundos una ruta con pocos lugares, elegidos según su tiempo, presupuesto e intereses.
+<p align="center">
+  <a href="https://youtu.be/qMhTEmsm-T8">Video (1:09)</a> ·
+  <a href="https://github.com/Sxnr/Rutia/releases/latest">APK Android</a> ·
+  <a href="./docs/hito-2/API.md">API</a> ·
+  <a href="./docs/hito-3/documentacion-final.pdf">Documentación final</a>
+</p>
 
-## 📱 Usar Rutia
+<p align="center">
+  <a href="https://github.com/Sxnr/Rutia/actions/workflows/pruebas.yml"><img src="https://github.com/Sxnr/Rutia/actions/workflows/pruebas.yml/badge.svg" alt="Pruebas"></a>
+  <a href="https://github.com/Sxnr/Rutia/actions/workflows/apk-android.yml"><img src="https://github.com/Sxnr/Rutia/actions/workflows/apk-android.yml/badge.svg" alt="APK Android"></a>
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/FastAPI-SQLAlchemy%202-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/React%20Native-Expo%2057-61DAFB?logo=expo&logoColor=black" alt="React Native con Expo">
+</p>
 
-1. **Instala la app:** descarga `rutia-v1.0.0.apk` del [último release](https://github.com/Sxnr/Rutia/releases/latest) en un Android y ábrelo.
-2. **Entra con el usuario de prueba** (ficticio, con la ruta de Daniel guardada): `demo@rutia.test` / `rutia-demo-2026`.
-3. **Crea una ruta:** 4 horas, $15.000, Museos y Restaurantes → 4 lugares, 3 h 49 min y $4.590.
+<p align="center"><sub>Proyecto universitario terminado (INGT1003, Universidad Mayor, noviembre de 2026). Queda publicado como muestra; no está en desarrollo activo.</sub></p>
 
-La app usa el backend publicado en `https://rutia-api.onrender.com/api/v1` ([estado](https://rutia-api.onrender.com/api/v1/health)).
-Paso a paso, datos de prueba y fallas frecuentes en el **[manual de uso e instalación](./docs/hito-3/manual.md)**.
+---
 
-🎬 **[Video promocional (1:09)](https://youtu.be/qMhTEmsm-T8)**
+## Qué es
 
-## 👥 Integrantes
+Para el turista de larga distancia al que le cuesta decidir qué visitar en Santiago entre tantas alternativas,
+Rutia entrega en segundos una ruta con pocos lugares, elegidos según su tiempo, presupuesto e intereses. La
+ruta se puede recalcular, guardar y marcar como visitada, en español o en inglés.
 
-* **Francisco Carrera** - [@Sxnr](https://github.com/Sxnr)
-* **Gerzon Toro** - [@gerzontoro](https://github.com/gerzontoro)
+El proyecto se hizo en tres hitos: propuesta y prototipo web, API con base de datos, y app móvil publicada.
 
-## 🧱 Stack
+## Pruébalo
 
-Decisión firmada en la [Propuesta del Hito 1](./docs/hito-1/propuesta.pdf), sección 6.
+* **Video:** el [video promocional (1:09)](https://youtu.be/qMhTEmsm-T8) muestra la app real de punta a punta.
+* **App Android:** descarga `rutia-v1.0.0.apk` del [último release](https://github.com/Sxnr/Rutia/releases/latest)
+  y entra con el usuario de prueba (ficticio) `demo@rutia.test` / `rutia-demo-2026`. Por ejemplo: 4 horas,
+  $15.000, Museos y Restaurantes → 4 lugares, 3 h 49 min y $4.590.
+* **API:** `https://rutia-api.onrender.com/api/v1` ([estado](https://rutia-api.onrender.com/api/v1/health)).
+  Corre en planes gratuitos de Render y Supabase, así que puede tardar en despertar o estar apagada; en ese caso
+  el video y el [manual](./docs/hito-3/manual.md) muestran el recorrido.
 
-| Capa | Tecnología | Estado |
+## Equipo
+
+* **Francisco Carrera** ([@Sxnr](https://github.com/Sxnr))
+* **Gerzon Toro** ([@gerzontoro](https://github.com/gerzontoro))
+
+## Stack
+
+| Capa | Tecnología | Carpeta |
 |---|---|---|
-| Backend (API) | Python + FastAPI + SQLAlchemy | ✅ Hito 2 · carpeta [`backend/`](./backend) |
-| Base de datos | PostgreSQL (alojado en Supabase) | ✅ Hito 2 · carpeta [`db/`](./db) |
-| App móvil | React Native + Expo (SDK 57), APK de Android | ✅ Hito 3 · carpeta [`mobile/`](./mobile) |
-| Publicación | Backend en Render (HTTPS) + APK en los releases de GitHub | ✅ Hito 3 · [`render.yaml`](./render.yaml) |
+| Backend (API) | Python + FastAPI + SQLAlchemy | [`backend/`](./backend) |
+| Base de datos | PostgreSQL (alojado en Supabase) | [`db/`](./db) |
+| App móvil | React Native + Expo (SDK 57), APK de Android | [`mobile/`](./mobile) |
+| Publicación | Backend en Render (HTTPS) + APK en los releases de GitHub | [`render.yaml`](./render.yaml) |
 
 Arquitectura: **monolito en tres capas** (presentación → negocio → datos).
 
-## 📁 Estructura
+## Estructura
 
 ```
 backend/
@@ -57,7 +82,7 @@ docs/
 prototipo-web/      Prototipo navegable del Hito 1 (React + Vite)
 ```
 
-## 🚀 Levantar el backend
+## Correrlo en local
 
 ### Requisitos
 
@@ -124,7 +149,7 @@ pytest                             # pruebas del generador de rutas (no necesita
 
 Las pruebas de la API completa necesitan una base **aparte**, porque la borran en cada ejecución. Agrega al `.env` una línea `TEST_DATABASE_URL=...` que apunte a un PostgreSQL local o a un segundo proyecto de Supabase, y vuelve a correr `pytest`. Nunca uses la base de la demo.
 
-## 🔌 API
+## API
 
 Tabla completa de rutas, parámetros, códigos de estado y ejemplos en **[docs/hito-2/API.md](./docs/hito-2/API.md)**.
 
@@ -140,7 +165,7 @@ Tabla completa de rutas, parámetros, códigos de estado y ejemplos en **[docs/h
 - **Códigos de error:** los errores de formato responden **400** y las reglas de negocio no cumplidas, **422**.
 - **Ley 21.719:** los usuarios pueden ver, corregir, descargar y eliminar sus datos; corregir, descargar y eliminar piden la contraseña.
 
-## 🗂️ Catálogo de lugares
+## Catálogo de lugares
 
 Los lugares viven en [`db/catalogo/lugares.csv`](./db/catalogo/lugares.csv) y sus fotos en `db/catalogo/fotos/`. Para revisar el CSV sin base de datos:
 
@@ -150,7 +175,7 @@ cd backend && python -m scripts.cargar_catalogo --validar
 
 Las fotos provienen de Wikimedia Commons con licencias libres; autoría y licencia en [CREDITS.md](./CREDITS.md).
 
-## ⚠️ Limitaciones conocidas
+## Limitaciones conocidas
 
 * **Sin tokens de sesión.** El login verifica la contraseña, pero el cliente envía `usuario_id` en cada petición. Para corregir, descargar o eliminar los datos de una cuenta se pide la contraseña. El siguiente paso es un token firmado.
 * **El límite de intentos vive en la memoria del servidor:** 5 contraseñas incorrectas en 15 minutos. Se reinicia si el servidor se reinicia.
@@ -159,9 +184,9 @@ Las fotos provienen de Wikimedia Commons con licencias libres; autoría y licenc
 * **El tiempo de traslado es una estimación** a pie: línea recta × 1,3 a 4 km/h, unos 19,5 minutos por km. No es una ruta real por calles.
 * **La app es solo Android y solo vertical**, y se instala desde el release, fuera de Google Play. Más detalle en la sección 10 de la [documentación final](./docs/hito-3/documentacion-final.pdf).
 
-## 📱 App móvil para desarrollo
+## App móvil para desarrollo
 
-Para usar la app basta el APK (ver [Usar Rutia](#-usar-rutia)). Para modificarla, con el backend levantado con `--host 0.0.0.0`:
+Para usar la app basta el APK (ver [Pruébalo](#pruébalo)). Para modificarla, con el backend levantado con `--host 0.0.0.0`:
 
 ```bash
 cd mobile
@@ -171,7 +196,7 @@ npx expo start                     # en Android, escanea el QR con Expo Go (mism
 
 Detalle, estructura y pendientes en [mobile/README.md](./mobile/README.md).
 
-## 🖥️ Prototipo web (Hito 1)
+## Prototipo web (Hito 1)
 
 ```bash
 cd prototipo-web
@@ -182,7 +207,7 @@ npm run dev                        # http://localhost:5173  ·  ?debug=1 muestra
 * Deploy: https://rutia-prototipo.netlify.app/
 * [Video de la demo (MP4)](./docs/hito-1/anexos/video/demo-rutia.mp4)
 
-## 📄 Documentos
+## Documentos
 
 🎬 **[Mira el video promocional de Rutia (1:09)](https://youtu.be/qMhTEmsm-T8)**
 
